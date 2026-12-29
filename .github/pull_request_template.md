@@ -8,7 +8,7 @@
 
 ## Checklist
 
-- [ ] `uv run pytest` and `scripts/lint.sh` pass (CI runs only the linters).
+- [ ] `uv run pytest` and `scripts/lint.sh` pass.
 - [ ] New behavior and its failure cases have tests built from synthetic data.
 - [ ] `docs/accounting.md` / `docs/data-sources.md` are updated if accounting or a source format changed.
 - [ ] `SCHEMA_VERSION` / the adapter's `PARSER_VERSION` are bumped if stored data or parsing changed.
