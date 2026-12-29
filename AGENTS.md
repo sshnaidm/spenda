@@ -8,7 +8,7 @@ Spenda is a local dashboard for the token usage and cost of coding agents (Codex
 
 ```bash
 uv sync                                  # set up the environment (Python 3.11+)
-uv run pytest -q                         # full test suite; CI does NOT run tests, so run them yourself
+uv run pytest -q                         # full test suite; CI runs this on Python 3.11 and 3.13
 scripts/lint.sh                          # ruff + flake8, 120-character lines; CI runs this
 scripts/ruff.sh --fix                    # apply safe ruff autofixes
 uv run spenda --help                     # CLI: ingest, watch, serve, doctor, sessions, export, prices, ...
